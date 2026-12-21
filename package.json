@@ -1,0 +1,14 @@
+{
+  "name": "expub-soundfont",
+  "version": "0.1.0",
+  "description": "expub-soundfont 跨项目 SoundFont 切片与多音区采样器资产仓库：零构建 5 层 CDN 分发，原生对接 midistage",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "gen:manifest": "node scripts/generate-manifest.mjs",
+    "check:soundfonts": "node scripts/check-soundfonts.mjs",
+    "upload:r2": "node scripts/upload-r2.mjs",
+    "verify:cdn": "node scripts/verify-cdn.mjs"
+  },
+  "license": "SEE LICENSE IN CREDITS.md"
+}
