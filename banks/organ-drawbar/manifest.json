@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/organ-drawbar",
+  "entries": [
+    {
+      "id": "expub/organ-drawbar/0-0-drawbar-organ",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Drawbar organ",
+      "bank": 0,
+      "program": 0,
+      "name": "Drawbar organ",
+      "file": "bank000-prog000.f6922f69.sf3",
+      "bytes": 428864,
+      "sizeBytes": 428864,
+      "sha256": "f6922f69f11a7a6bbc85e711048cea44955c6addf9c62d082fe8fae8aaf930f2"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/kalimba",
+  "entries": [
+    {
+      "id": "expub/kalimba/0-0-kalimba",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Kalimba",
+      "bank": 0,
+      "program": 0,
+      "name": "Instrument",
+      "file": "bank000-prog000.48c14dd3.sf3",
+      "bytes": 868004,
+      "sizeBytes": 868004,
+      "sha256": "48c14dd33625bf23fb2d7b12323a3a8ca2f235da95e9631c3aa843ab065a4bc2"
+    }
+  ]
+}

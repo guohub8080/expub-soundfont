@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/percussion-world",
+  "entries": [
+    {
+      "id": "expub/percussion-world/0-0-world-percussion",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "World Percussion",
+      "bank": 0,
+      "program": 0,
+      "name": "World Percussion",
+      "file": "bank000-prog000.ef38e24d.sf3",
+      "bytes": 1784102,
+      "sizeBytes": 1784102,
+      "sha256": "ef38e24d91f1c11fc3403e97a424d4f63e52736b649496a10de8fcf80072734e"
+    }
+  ]
+}

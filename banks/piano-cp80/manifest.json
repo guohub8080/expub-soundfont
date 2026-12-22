@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/piano-cp80",
+  "entries": [
+    {
+      "id": "expub/piano-cp80/0-0-yamaha-cp-80",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Yamaha CP-80",
+      "bank": 0,
+      "program": 0,
+      "name": "Yamaha CP-80",
+      "file": "bank000-prog000.8ca06b53.sf3",
+      "bytes": 2820400,
+      "sizeBytes": 2820400,
+      "sha256": "8ca06b534b8ce91c3f26340751c50a04a09584270947518acdc6c7c9c2b06dcd"
+    }
+  ]
+}

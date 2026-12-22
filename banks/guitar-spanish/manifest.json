@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/guitar-spanish",
+  "entries": [
+    {
+      "id": "expub/guitar-spanish/0-0-classical-guitar",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Classical guitar",
+      "bank": 0,
+      "program": 0,
+      "name": "Classical guitar",
+      "file": "bank000-prog000.a18cf461.sf3",
+      "bytes": 1523150,
+      "sizeBytes": 1523150,
+      "sha256": "a18cf461a9a2efba819a391a45ae379725a946acd4ffa23bc38aa261dcc8c5af"
+    }
+  ]
+}

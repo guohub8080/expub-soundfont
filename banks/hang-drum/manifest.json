@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/hang-drum",
+  "entries": [
+    {
+      "id": "expub/hang-drum/0-0-hang-d-minor",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Hang D minor",
+      "bank": 0,
+      "program": 0,
+      "name": "Hang D minor",
+      "file": "bank000-prog000.341f14d0.sf3",
+      "bytes": 2344442,
+      "sizeBytes": 2344442,
+      "sha256": "341f14d00d480cc691829c2e721ac158615513adf5e7eadfa1c39ffbcba9588f"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/ocarina",
+  "entries": [
+    {
+      "id": "expub/ocarina/0-0-ocarina",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Ocarina",
+      "bank": 0,
+      "program": 0,
+      "name": "Ocarina",
+      "file": "bank000-prog000.8d791aab.sf3",
+      "bytes": 367074,
+      "sizeBytes": 367074,
+      "sha256": "8d791aabcd463b37a8fe16bd97b34175f42d9d203b650541ab69c723e057ce30"
+    }
+  ]
+}

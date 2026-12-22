@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/harp-folk",
+  "entries": [
+    {
+      "id": "expub/harp-folk/0-0-folk-harp",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Folk Harp",
+      "bank": 0,
+      "program": 0,
+      "name": "Folk Harp",
+      "file": "bank000-prog000.4035570f.sf3",
+      "bytes": 4710652,
+      "sizeBytes": 4710652,
+      "sha256": "4035570f5ea360131f9f09c0db92a3a50bb4a36e9de826ac1e0b41566aeb4f58"
+    }
+  ]
+}

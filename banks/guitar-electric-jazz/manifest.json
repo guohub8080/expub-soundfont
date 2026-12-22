@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/guitar-electric-jazz",
+  "entries": [
+    {
+      "id": "expub/guitar-electric-jazz/0-0-electric-guitar-jazz",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Jazz Electric Guitar",
+      "bank": 0,
+      "program": 0,
+      "name": "EGuitar Jz. Br. Sm.",
+      "file": "bank000-prog000.5d26ba85.sf3",
+      "bytes": 487136,
+      "sizeBytes": 487136,
+      "sha256": "5d26ba857405e948b501e29cb6850f8a36efa0b1e0803943727d89f5712ae326"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/organ-church",
+  "entries": [
+    {
+      "id": "expub/organ-church/0-0-church-organ",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Church Organ",
+      "bank": 0,
+      "program": 0,
+      "name": "Church organ emulat",
+      "file": "bank000-prog000.5eaeeef0.sf3",
+      "bytes": 1141182,
+      "sizeBytes": 1141182,
+      "sha256": "5eaeeef0278286c02637f80a40f8a881a04d6bcd38723b09afd4dbf125c6e233"
+    }
+  ]
+}

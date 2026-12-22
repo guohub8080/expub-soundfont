@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/guzheng",
+  "entries": [
+    {
+      "id": "expub/guzheng/0-0-guzheng",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Guzheng",
+      "bank": 0,
+      "program": 0,
+      "name": "Guzheng",
+      "file": "bank000-prog000.acf5566a.sf3",
+      "bytes": 560648,
+      "sizeBytes": 560648,
+      "sha256": "acf5566adda2eff118f6d18805d6e48f640bab4bee4b2f6a9c92d9afc407a1a6"
+    }
+  ]
+}

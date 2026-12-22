@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/marimba",
+  "entries": [
+    {
+      "id": "expub/marimba/0-0-concert-marimba",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Concert Marimba",
+      "bank": 0,
+      "program": 0,
+      "name": "Concert Marimba",
+      "file": "bank000-prog000.fd0b12b2.sf3",
+      "bytes": 1048476,
+      "sizeBytes": 1048476,
+      "sha256": "fd0b12b29a6d70bc89086ddf9dd78ef8b7575408c1c9cb0ca4373e0977ba69bc"
+    }
+  ]
+}

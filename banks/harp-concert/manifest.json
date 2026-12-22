@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/harp-concert",
+  "entries": [
+    {
+      "id": "expub/harp-concert/0-0-concert-harp",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Concert Harp",
+      "bank": 0,
+      "program": 0,
+      "name": "Instrument",
+      "file": "bank000-prog000.e275dc01.sf3",
+      "bytes": 845056,
+      "sizeBytes": 845056,
+      "sha256": "e275dc01f9567c45459014db15dd7552adcf877fea97754cc9e3e7a3e14c3fed"
+    }
+  ]
+}

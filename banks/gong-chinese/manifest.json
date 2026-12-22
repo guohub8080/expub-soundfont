@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/gong-chinese",
+  "entries": [
+    {
+      "id": "expub/gong-chinese/128-0-chinese-gong-kit",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Chinese Gong Kit",
+      "bank": 128,
+      "program": 0,
+      "name": "Chinese Gong Kit",
+      "file": "bank128-prog000.2cb5d476.sf3",
+      "bytes": 868894,
+      "sizeBytes": 868894,
+      "sha256": "2cb5d4763563cf42e8d2f8a7454a6f8e939de3dc062f144bf7fab0babf370e7c"
+    }
+  ]
+}

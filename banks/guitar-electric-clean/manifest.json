@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/guitar-electric-clean",
+  "entries": [
+    {
+      "id": "expub/guitar-electric-clean/0-0-electric-guitar-clean",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Clean Electric Guitar",
+      "bank": 0,
+      "program": 0,
+      "name": "EGuitar Cl. Br. Sm.",
+      "file": "bank000-prog000.b96fec36.sf3",
+      "bytes": 838094,
+      "sizeBytes": 838094,
+      "sha256": "b96fec362a1b5dbf556e3cbbff60e82834a9efa6a583679d114ebc55a52dca0f"
+    }
+  ]
+}
