@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/dizi",
+  "entries": [
+    {
+      "id": "expub/dizi/0-0-chinese-dizi",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Chinese Dizi",
+      "bank": 0,
+      "program": 0,
+      "name": "Chinese Dizi",
+      "file": "bank000-prog000.aceb0e1d.sf3",
+      "bytes": 877554,
+      "sizeBytes": 877554,
+      "sha256": "aceb0e1de448158d9ecb6952a37c08b07da9a65d64528fd2a27d6242b21e676c"
+    }
+  ]
+}

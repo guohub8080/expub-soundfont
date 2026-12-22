@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/drum-tr505",
+  "entries": [
+    {
+      "id": "expub/drum-tr505/128-0-roland-tr-505",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Roland TR-505",
+      "bank": 128,
+      "program": 0,
+      "name": "Roland TR-505",
+      "file": "bank128-prog000.697eae97.sf3",
+      "bytes": 217750,
+      "sizeBytes": 217750,
+      "sha256": "697eae976fa552369adc6a5d10bd4c57d20fe94f85ff8250052ed37072cea213"
+    }
+  ]
+}

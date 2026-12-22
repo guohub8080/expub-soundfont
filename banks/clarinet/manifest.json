@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/clarinet",
+  "entries": [
+    {
+      "id": "expub/clarinet/0-0-clarinet",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Clarinet",
+      "bank": 0,
+      "program": 0,
+      "name": "Instrument",
+      "file": "bank000-prog000.b30c1326.sf3",
+      "bytes": 786400,
+      "sizeBytes": 786400,
+      "sha256": "b30c13266ee568ed4fd82f761eb09d1c19f20bbdd2e6a382c41943c97d6b394a"
+    }
+  ]
+}

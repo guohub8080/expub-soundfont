@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/bass-lately",
+  "entries": [
+    {
+      "id": "expub/bass-lately/0-0-lately-bass",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Lately Bass",
+      "bank": 0,
+      "program": 0,
+      "name": "Lately Bass",
+      "file": "bank000-prog000.f44e3740.sf3",
+      "bytes": 411664,
+      "sizeBytes": 411664,
+      "sha256": "f44e37402f064f1aabbe7ed4caa0d75ba0965a78eac68e0e565c386fbf1658f3"
+    }
+  ]
+}

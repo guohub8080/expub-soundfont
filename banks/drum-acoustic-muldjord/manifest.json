@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/drum-acoustic-muldjord",
+  "entries": [
+    {
+      "id": "expub/drum-acoustic-muldjord/0-0-muldjordkit",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "MuldjordKit",
+      "bank": 0,
+      "program": 0,
+      "name": "MuldjordKit",
+      "file": "bank000-prog000.fe595ccf.sf3",
+      "bytes": 21451012,
+      "sizeBytes": 21451012,
+      "sha256": "fe595ccf22af8dfbbb1f701c938729150e6e5f4d66b8936f47c773a21b269df0"
+    }
+  ]
+}

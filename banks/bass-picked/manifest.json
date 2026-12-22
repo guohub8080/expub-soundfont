@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/bass-picked",
+  "entries": [
+    {
+      "id": "expub/bass-picked/0-0-picked-bass-yr",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Picked Bass YR",
+      "bank": 0,
+      "program": 0,
+      "name": "Picked Bass YR",
+      "file": "bank000-prog000.ee1baa4a.sf3",
+      "bytes": 322004,
+      "sizeBytes": 322004,
+      "sha256": "ee1baa4adc0fe732ad775418701c58eccf6993d5c1c2df5a285ece933a622895"
+    }
+  ]
+}

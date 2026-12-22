@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/drum-synth-fp",
+  "entries": [
+    {
+      "id": "expub/drum-synth-fp/0-0-synth-percussion",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Synthesizer Percussion",
+      "bank": 0,
+      "program": 0,
+      "name": "Synthesizer percuss",
+      "file": "bank000-prog000.8df1c3a2.sf3",
+      "bytes": 228924,
+      "sizeBytes": 228924,
+      "sha256": "8df1c3a28df63a257d595af62f758022e920291924075e43d47a1a5210104261"
+    }
+  ]
+}

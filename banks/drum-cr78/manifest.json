@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/drum-cr78",
+  "entries": [
+    {
+      "id": "expub/drum-cr78/128-0-roland-cr-78",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Roland CR-78",
+      "bank": 128,
+      "program": 0,
+      "name": "Roland CR-78",
+      "file": "bank128-prog000.b2905e29.sf3",
+      "bytes": 173696,
+      "sizeBytes": 173696,
+      "sha256": "b2905e29cc83b524c744d84d8cd32a6ec13b14519f75ccc32e40f9d005a3a184"
+    }
+  ]
+}

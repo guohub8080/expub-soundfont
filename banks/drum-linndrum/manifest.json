@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/drum-linndrum",
+  "entries": [
+    {
+      "id": "expub/drum-linndrum/128-0-linndrum-lm-2",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "LinnDrum LM-2",
+      "bank": 128,
+      "program": 0,
+      "name": "LinnDrum LM-2",
+      "file": "bank128-prog000.a7b89765.sf3",
+      "bytes": 226020,
+      "sizeBytes": 226020,
+      "sha256": "a7b89765e287f860f38bfda5531676176d8a5789103c7a1b5a15550202517439"
+    }
+  ]
+}

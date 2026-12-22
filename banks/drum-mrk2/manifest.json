@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/drum-mrk2",
+  "entries": [
+    {
+      "id": "expub/drum-mrk2/128-0-maestro-mrk-2",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Maestro MRK-2",
+      "bank": 128,
+      "program": 0,
+      "name": "Maestro MRK-2",
+      "file": "bank128-prog000.b6f0680e.sf3",
+      "bytes": 188172,
+      "sizeBytes": 188172,
+      "sha256": "b6f0680e188074f9f405c190c3446d40f801d7cd4d6e349aba96dfa4cb7a063a"
+    }
+  ]
+}

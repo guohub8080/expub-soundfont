@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/bass-finger",
+  "entries": [
+    {
+      "id": "expub/bass-finger/0-0-finger-bass-yr",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Finger Bass YR",
+      "bank": 0,
+      "program": 0,
+      "name": "Finger Bass YR",
+      "file": "bank000-prog000.870364b6.sf3",
+      "bytes": 330194,
+      "sizeBytes": 330194,
+      "sha256": "870364b6e501650c3c0b192d90d3d012b77ca2c76ba5c6744bdfefc008fcbdbb"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "namespace": "expub/drum-tr808",
+  "entries": [
+    {
+      "id": "expub/drum-tr808/0-0-tr-808-sub-bass",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "TR-808 Sub Bass",
+      "bank": 0,
+      "program": 0,
+      "name": "TR-808 Sub Bass",
+      "file": "bank000-prog000.4be13649.sf3",
+      "bytes": 14252,
+      "sizeBytes": 14252,
+      "sha256": "4be13649638ba17e07f47704456d91d208de7eaadc970de3a910b993c8163a27"
+    },
+    {
+      "id": "expub/drum-tr808/128-0-tr-808-kit",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "TR-808 Kit",
+      "bank": 128,
+      "program": 0,
+      "name": "TR-808 Kit",
+      "file": "bank128-prog000.d9b45870.sf3",
+      "bytes": 258010,
+      "sizeBytes": 258010,
+      "sha256": "d9b45870aee388bff85464f011d754aa09b07d6d8ccd3de2d8f0e8ed6344bd2e"
+    }
+  ]
+}
