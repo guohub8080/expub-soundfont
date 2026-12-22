@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/piano-headroom-c3",
+  "entries": [
+    {
+      "id": "expub/piano-headroom-c3/0-0-headroom-piano",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Headroom Piano",
+      "bank": 0,
+      "program": 0,
+      "name": "Headroom Piano",
+      "file": "bank000-prog000.f4a19a56.sf3",
+      "bytes": 18733768,
+      "sizeBytes": 18733768,
+      "sha256": "f4a19a566738ec9468b22a0f75b3ba9aae8f618b4d6c94413b48ee2548d37ade"
+    }
+  ]
+}
