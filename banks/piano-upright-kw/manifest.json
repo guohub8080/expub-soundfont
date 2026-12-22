@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/piano-upright-kw",
+  "entries": [
+    {
+      "id": "expub/piano-upright-kw/0-0-upright-piano-kw",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Upright piano KW",
+      "bank": 0,
+      "program": 0,
+      "name": "Upright piano KW",
+      "file": "bank000-prog000.9314bf25.sf3",
+      "bytes": 841542,
+      "sizeBytes": 841542,
+      "sha256": "9314bf256dc62547a6c5c9c464b5f32afe40dd76a52646df5a47542882a11740"
+    }
+  ]
+}

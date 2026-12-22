@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "namespace": "expub/recorder",
+  "entries": [
+    {
+      "id": "expub/recorder/0-0-recorder",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Recorder",
+      "bank": 0,
+      "program": 0,
+      "name": "Recorder",
+      "file": "bank000-prog000.4a17812c.sf3",
+      "bytes": 1026472,
+      "sizeBytes": 1026472,
+      "sha256": "4a17812c2e73f9781973e5aff79770c9df47e1b63ce7158257800efdde9c7cce"
+    },
+    {
+      "id": "expub/recorder/0-1-recorder-n1",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Recorder N1",
+      "bank": 0,
+      "program": 1,
+      "name": "Recorder N1",
+      "file": "bank000-prog001.f1d960ec.sf3",
+      "bytes": 468832,
+      "sizeBytes": 468832,
+      "sha256": "f1d960ec0948820364fd086557297543313800ffdaa1862e4043418e59db04a8"
+    },
+    {
+      "id": "expub/recorder/0-2-recorder-n2",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Recorder N2",
+      "bank": 0,
+      "program": 2,
+      "name": "Recorder N2",
+      "file": "bank000-prog002.6c8dc541.sf3",
+      "bytes": 514842,
+      "sizeBytes": 514842,
+      "sha256": "6c8dc5413e09d077a674dcc94cd3264fcc67db89907d2c286057993bc039787d"
+    }
+  ]
+}

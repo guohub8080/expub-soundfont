@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/piano-ydp",
+  "entries": [
+    {
+      "id": "expub/piano-ydp/0-0-grand-piano",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Grand Piano",
+      "bank": 0,
+      "program": 0,
+      "name": "Grand Piano",
+      "file": "bank000-prog000.d668df25.sf3",
+      "bytes": 10480482,
+      "sizeBytes": 10480482,
+      "sha256": "d668df25ed5d493bd372a78c380ab9ceaf06af3a5d89675e9a75d26dc66b8832"
+    }
+  ]
+}

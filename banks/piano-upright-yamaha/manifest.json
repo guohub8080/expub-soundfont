@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/piano-upright-yamaha",
+  "entries": [
+    {
+      "id": "expub/piano-upright-yamaha/0-0-yamaha-upright",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Yamaha Upright",
+      "bank": 0,
+      "program": 0,
+      "name": "Yamaha Upright",
+      "file": "bank000-prog000.cbab11de.sf3",
+      "bytes": 3285500,
+      "sizeBytes": 3285500,
+      "sha256": "cbab11de62fa865217aaad4720d5536239193eb0653fbf8bb159ca789827aad0"
+    }
+  ]
+}

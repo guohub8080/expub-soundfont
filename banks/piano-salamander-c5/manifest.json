@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/piano-salamander-c5",
+  "entries": [
+    {
+      "id": "expub/piano-salamander-c5/0-0-salamander-grand-c5",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Salamander Grand C5",
+      "bank": 0,
+      "program": 0,
+      "name": "Salamander Grand C5",
+      "file": "bank000-prog000.f1967dc1.sf3",
+      "bytes": 14433808,
+      "sizeBytes": 14433808,
+      "sha256": "f1967dc1dcc51183dfc4d72aaf129f58bb0d95455c1f27a60d9f34f5d8ba6307"
+    }
+  ]
+}
