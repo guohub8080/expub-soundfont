@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "Acoustic Hybrid Drum Kit",
+  "engine": "drum_kit",
+  "gain": 0.92,
+  "polyphony": 16,
+  "stereoSpread": 0.25,
+  "punch": 1.1,
+  "tone": 1.15,
+  "decayScale": 0.85,
+  "snareSnap": 1.35,
+  "hatBrightness": 1.2,
+  "metallicMix": 0.85
+}

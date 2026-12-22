@@ -19,7 +19,7 @@ import { buildRootManifest, discoverPacks, renderRootManifest } from './generate
 import { isPublicCdnFile } from './upload-r2.mjs';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const AUDIO_EXT_RE = /\.(?:sf2|wav|ogg|mp3|flac)$/i;
+const ASSET_EXT_RE = /\.(?:sf2|sf3|wav|ogg|mp3|flac|synth\.json)$/i;
 const ALLOWED_LICENSES = new Set([
   'MIT',
   'Apache-2.0',
@@ -29,6 +29,7 @@ const ALLOWED_LICENSES = new Set([
   'BSD-3-Clause',
   'CC-BY-4.0',
   'CC-BY-3.0',
+  'GeneralUser-GS-2.0',
   'ISC',
   'Unlicense',
 ]);
@@ -159,8 +160,8 @@ for (const { zone, pack, packDir, manifestPath } of packs) {
   );
 
   for (const absFile of walkFiles(packDir)) {
-    if (AUDIO_EXT_RE.test(absFile) && !referenced.has(path.resolve(absFile))) {
-      fail(`孤儿音频文件未被 manifest.json 引用：${path.relative(ROOT, absFile).replace(/\\/g, '/')}`);
+    if (ASSET_EXT_RE.test(absFile) && !referenced.has(path.resolve(absFile))) {
+      fail(`孤儿音色资产未被 manifest.json 引用：${path.relative(ROOT, absFile).replace(/\\/g, '/')}`);
     }
   }
 }
@@ -182,6 +183,8 @@ const forbiddenSamples = [
   'scripts/upload-r2.mjs',
   'scripts/check-soundfonts.mjs',
   'scripts/generate-manifest.mjs',
+  'scripts/bundle-offline.mjs',
+  'scripts/build-sf2-from-wavs.mjs',
   'scripts/catalog.json',
   'sources/gm.sf2',
 ];

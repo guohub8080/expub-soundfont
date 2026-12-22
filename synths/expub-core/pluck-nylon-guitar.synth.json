@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "Nylon Guitar Physical",
+  "engine": "pluck",
+  "gain": 0.88,
+  "polyphony": 12,
+  "stereoSpread": 0.22,
+  "pickPosition": 0.28,
+  "damping": 0.36,
+  "decay": 0.9945,
+  "brightness": 0.68,
+  "excitationNoise": 0.88,
+  "excitationSaw": 0.12,
+  "bodyResonanceHz": 210,
+  "bodyResonanceMix": 0.3,
+  "releaseSec": 0.3
+}

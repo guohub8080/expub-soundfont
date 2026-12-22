@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "Finger Harp Physical",
+  "engine": "pluck",
+  "gain": 0.86,
+  "polyphony": 20,
+  "stereoSpread": 0.38,
+  "pickPosition": 0.42,
+  "damping": 0.32,
+  "decay": 0.996,
+  "brightness": 0.62,
+  "excitationNoise": 0.9,
+  "excitationSaw": 0.1,
+  "bodyResonanceHz": 195,
+  "bodyResonanceMix": 0.2,
+  "releaseSec": 0.65
+}

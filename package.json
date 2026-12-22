@@ -7,6 +7,7 @@
   "scripts": {
     "gen:manifest": "node scripts/generate-manifest.mjs",
     "check:soundfonts": "node scripts/check-soundfonts.mjs",
+    "bundle:offline": "node scripts/bundle-offline.mjs",
     "upload:r2": "node scripts/upload-r2.mjs",
     "verify:cdn": "node scripts/verify-cdn.mjs"
   },

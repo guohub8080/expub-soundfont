@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "name": "NES Triangle Bass",
+  "engine": "chiptune",
+  "gain": 0.92,
+  "polyphony": 4,
+  "stereoSpread": 0,
+  "waveform": "triangle",
+  "bitCrushSteps": 16,
+  "envelope": {
+    "attackSec": 0.003,
+    "decaySec": 0.08,
+    "sustainLevel": 0.88,
+    "releaseSec": 0.06
+  }
+}

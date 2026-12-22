@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "Pipa Physical Pluck",
+  "engine": "pluck",
+  "gain": 0.92,
+  "polyphony": 16,
+  "stereoSpread": 0.18,
+  "pickPosition": 0.13,
+  "damping": 0.24,
+  "decay": 0.9925,
+  "brightness": 0.88,
+  "excitationNoise": 0.82,
+  "excitationSaw": 0.18,
+  "bodyResonanceHz": 340,
+  "bodyResonanceMix": 0.28,
+  "releaseSec": 0.18
+}

@@ -11,6 +11,9 @@
 /banks/*/*.sf2
   Cache-Control: public, max-age=31536000, immutable
 
+/banks/*/*.sf3
+  Cache-Control: public, max-age=31536000, immutable
+
 /samplers/*/*
   Cache-Control: public, max-age=31536000, immutable
 

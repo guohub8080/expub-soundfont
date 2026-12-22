@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "Steel Acoustic Guitar",
+  "engine": "pluck",
+  "gain": 0.88,
+  "polyphony": 16,
+  "stereoSpread": 0.28,
+  "pickPosition": 0.2,
+  "damping": 0.22,
+  "decay": 0.9958,
+  "brightness": 0.86,
+  "excitationNoise": 0.8,
+  "excitationSaw": 0.2,
+  "unisonDetuneCents": 3.5,
+  "hammerSoftness": 0.08,
+  "bodyResonanceHz": 190,
+  "bodyResonanceMix": 0.3,
+  "releaseSec": 0.26
+}

@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 /**
- * 扫描 banks/ 与 samplers/ 下所有子包 manifest.json，确定性生成根 soundfonts.json
+ * 扫描 banks/、samplers/ 与 synths/ 下所有子包 manifest.json，确定性生成根 soundfonts.json
  * （遵循 midistage SoundAssetManifest v1 规范）。
  *
  *   node scripts/generate-manifest.mjs
@@ -11,7 +11,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const ZONES = ['banks', 'samplers'];
+const ZONES = ['banks', 'samplers', 'synths'];
 
 function toPosix(relPath) {
   return relPath.replace(/\\/g, '/');
@@ -62,7 +62,8 @@ export function buildRootManifest(rootDir = ROOT) {
       const sizeBytes = statExists ? fs.statSync(absFile).size : (item.sizeBytes ?? item.bytes ?? 0);
       const sha256 = item.sha256 || (statExists ? sha256File(absFile) : '');
 
-      const kind = item.kind || (zone === 'samplers' ? 'sample' : 'sf2');
+      const kind =
+        item.kind || (zone === 'samplers' ? 'sample' : zone === 'synths' ? 'synth' : 'sf2');
       const id =
         item.id ||
         `expub/${pack}/${item.bank ?? 0}-${item.program ?? 0}`;
@@ -76,8 +77,11 @@ export function buildRootManifest(rootDir = ROOT) {
         sizeBytes,
         sha256,
       };
+      if (item.format !== undefined) normalized.format = item.format;
       if (item.bank !== undefined) normalized.bank = item.bank;
       if (item.program !== undefined) normalized.program = item.program;
+      if (item.minNote !== undefined) normalized.minNote = item.minNote;
+      if (item.maxNote !== undefined) normalized.maxNote = item.maxNote;
       if (item.sampleConfig !== undefined) normalized.sampleConfig = item.sampleConfig;
       if (item.sampleFormat !== undefined) normalized.sampleFormat = item.sampleFormat;
       if (item.shouldReplace !== undefined) normalized.shouldReplace = item.shouldReplace;

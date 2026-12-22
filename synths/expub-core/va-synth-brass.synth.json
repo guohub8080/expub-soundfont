@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "name": "80s Synth Brass",
+  "engine": "subtractive",
+  "gain": 0.82,
+  "polyphony": 12,
+  "stereoSpread": 0.28,
+  "osc1Wave": "saw",
+  "osc2Wave": "saw",
+  "osc2Semitones": 0,
+  "osc2DetuneCents": 8.5,
+  "osc2Mix": 0.78,
+  "filterKind": "lowpass",
+  "cutoffHz": 750,
+  "resonance": 0.26,
+  "filterEnvAmountHz": 3600,
+  "keyTrack": 0.5,
+  "filterEnvelope": {
+    "attackSec": 0.065,
+    "decaySec": 0.35,
+    "sustainLevel": 0.42,
+    "releaseSec": 0.26
+  },
+  "envelope": {
+    "attackSec": 0.035,
+    "decaySec": 0.25,
+    "sustainLevel": 0.8,
+    "releaseSec": 0.24
+  }
+}

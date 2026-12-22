@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "name": "Analog Saw Sub Bass",
+  "engine": "subtractive",
+  "gain": 0.88,
+  "polyphony": 8,
+  "stereoSpread": 0.05,
+  "osc1Wave": "saw",
+  "osc2Wave": "pulse",
+  "osc2Semitones": 0,
+  "osc2DetuneCents": -6,
+  "osc2Mix": 0.55,
+  "pulseWidth": 0.42,
+  "subMix": 0.55,
+  "filterKind": "lowpass",
+  "cutoffHz": 420,
+  "resonance": 0.38,
+  "filterEnvAmountHz": 2400,
+  "keyTrack": 0.35,
+  "filterEnvelope": {
+    "attackSec": 0.004,
+    "decaySec": 0.22,
+    "sustainLevel": 0.18,
+    "releaseSec": 0.14
+  },
+  "envelope": {
+    "attackSec": 0.004,
+    "decaySec": 0.18,
+    "sustainLevel": 0.76,
+    "releaseSec": 0.14
+  }
+}

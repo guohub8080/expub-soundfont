@@ -1,12 +1,5 @@
 node_modules/
-sources/**/*.sf2
-sources/**/*.sf3
-sources/**/*.wav
-sources/**/*.ogg
-sources/**/*.mp3
-sources/**/*.flac
-sources/**/*.zip
-sources/**/*.tar.gz
+sources/
 .DS_Store
 .r2-manifest.json
 dev_temp/

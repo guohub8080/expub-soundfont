@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "name": "Warm Analog Pad",
+  "engine": "subtractive",
+  "gain": 0.78,
+  "polyphony": 16,
+  "stereoSpread": 0.45,
+  "osc1Wave": "saw",
+  "osc2Wave": "saw",
+  "osc2Semitones": 0,
+  "osc2DetuneCents": 11,
+  "osc2Mix": 0.85,
+  "subMix": 0.25,
+  "filterKind": "lowpass",
+  "cutoffHz": 1100,
+  "resonance": 0.22,
+  "filterEnvAmountHz": 1400,
+  "keyTrack": 0.45,
+  "filterEnvelope": {
+    "attackSec": 0.35,
+    "decaySec": 1.2,
+    "sustainLevel": 0.55,
+    "releaseSec": 0.9
+  },
+  "lfoRateHz": 1.4,
+  "lfoPitchCents": 4.5,
+  "lfoFilterHz": 160,
+  "envelope": {
+    "attackSec": 0.28,
+    "decaySec": 0.8,
+    "sustainLevel": 0.82,
+    "releaseSec": 0.85
+  }
+}

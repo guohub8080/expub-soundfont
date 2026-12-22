@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "name": "FM Glass Bells",
+  "engine": "fm",
+  "gain": 0.8,
+  "polyphony": 16,
+  "stereoSpread": 0.4,
+  "algorithm": "dual_pair",
+  "feedback": 0.12,
+  "modulationIndex": 2.6,
+  "operators": [
+    {
+      "ratio": 1,
+      "detuneCents": 0,
+      "level": 1,
+      "velocitySens": 0.5,
+      "envelope": {
+        "attackSec": 0.002,
+        "decaySec": 1.4,
+        "sustainLevel": 0.04,
+        "releaseSec": 0.75
+      }
+    },
+    {
+      "ratio": 7,
+      "detuneCents": 2,
+      "level": 0.36,
+      "velocitySens": 0.85,
+      "envelope": {
+        "attackSec": 0.001,
+        "decaySec": 0.18,
+        "sustainLevel": 0,
+        "releaseSec": 0.12
+      }
+    },
+    {
+      "ratio": 2,
+      "detuneCents": 4,
+      "level": 0.55,
+      "velocitySens": 0.55,
+      "envelope": {
+        "attackSec": 0.002,
+        "decaySec": 1.1,
+        "sustainLevel": 0,
+        "releaseSec": 0.65
+      }
+    },
+    {
+      "ratio": 14,
+      "detuneCents": -3,
+      "level": 0.28,
+      "velocitySens": 0.9,
+      "envelope": {
+        "attackSec": 0.001,
+        "decaySec": 0.09,
+        "sustainLevel": 0,
+        "releaseSec": 0.08
+      }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "name": "Retro LFSR Noise",
+  "engine": "chiptune",
+  "gain": 0.78,
+  "polyphony": 8,
+  "stereoSpread": 0.15,
+  "waveform": "noise",
+  "envelope": {
+    "attackSec": 0.002,
+    "decaySec": 0.18,
+    "sustainLevel": 0.05,
+    "releaseSec": 0.12
+  }
+}

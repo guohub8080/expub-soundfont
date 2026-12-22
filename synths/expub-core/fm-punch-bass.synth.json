@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "name": "Punchy FM Bass",
+  "engine": "fm",
+  "gain": 0.92,
+  "polyphony": 8,
+  "stereoSpread": 0.05,
+  "algorithm": "branch",
+  "feedback": 0.42,
+  "modulationIndex": 3.1,
+  "operators": [
+    {
+      "ratio": 1,
+      "detuneCents": 0,
+      "level": 1,
+      "velocitySens": 0.45,
+      "envelope": {
+        "attackSec": 0.003,
+        "decaySec": 0.32,
+        "sustainLevel": 0.58,
+        "releaseSec": 0.12
+      }
+    },
+    {
+      "ratio": 1,
+      "detuneCents": 0,
+      "level": 0.72,
+      "velocitySens": 0.75,
+      "envelope": {
+        "attackSec": 0.002,
+        "decaySec": 0.16,
+        "sustainLevel": 0.12,
+        "releaseSec": 0.08
+      }
+    },
+    {
+      "ratio": 2,
+      "detuneCents": 0,
+      "level": 0.52,
+      "velocitySens": 0.85,
+      "envelope": {
+        "attackSec": 0.002,
+        "decaySec": 0.11,
+        "sustainLevel": 0.05,
+        "releaseSec": 0.06
+      }
+    },
+    {
+      "ratio": 3,
+      "detuneCents": 2,
+      "level": 0.38,
+      "velocitySens": 0.9,
+      "envelope": {
+        "attackSec": 0.001,
+        "decaySec": 0.07,
+        "sustainLevel": 0,
+        "releaseSec": 0.05
+      }
+    }
+  ]
+}

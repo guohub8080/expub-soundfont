@@ -24,7 +24,7 @@ const CONCURRENCY = 6;
 
 const PUBLIC_TOP_FILES = new Set(['soundfonts.json', 'index.html']);
 const PUBLIC_ASSET_RE =
-  /^(?:banks\/[^/]+\/(?:manifest\.json|[^/]+\.sf2)|samplers\/[^/]+\/(?:manifest\.json|.+\.(?:wav|ogg|mp3|flac)))$/i;
+  /^(?:banks\/[^/]+\/(?:manifest\.json|[^/]+\.sf[23])|samplers\/[^/]+\/(?:manifest\.json|.+\.(?:wav|ogg|mp3|flac))|synths\/[^/]+\/(?:manifest\.json|[^/]+\.synth\.json))$/i;
 
 /** 判定相对路径是否属于公网 CDN 白名单资产 */
 export function isPublicCdnFile(rel) {
@@ -36,6 +36,7 @@ export function isPublicCdnFile(rel) {
 
 const CONTENT_TYPES = {
   '.sf2': 'application/octet-stream',
+  '.sf3': 'application/octet-stream',
   '.wav': 'audio/wav',
   '.ogg': 'audio/ogg',
   '.mp3': 'audio/mpeg',

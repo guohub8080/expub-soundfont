@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "Physical Grand Piano",
+  "engine": "pluck",
+  "gain": 0.9,
+  "polyphony": 24,
+  "stereoSpread": 0.35,
+  "pickPosition": 0.16,
+  "damping": 0.17,
+  "decay": 0.9968,
+  "brightness": 0.78,
+  "excitationNoise": 0.72,
+  "excitationSaw": 0.28,
+  "unisonDetuneCents": 6,
+  "hammerSoftness": 0.72,
+  "bodyResonanceHz": 260,
+  "bodyResonanceMix": 0.28,
+  "releaseSec": 0.32
+}

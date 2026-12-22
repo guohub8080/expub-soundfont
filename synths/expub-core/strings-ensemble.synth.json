@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "Symphonic Strings",
+  "engine": "subtractive",
+  "gain": 0.8,
+  "polyphony": 20,
+  "stereoSpread": 0.55,
+  "osc1Wave": "saw",
+  "osc2Wave": "saw",
+  "osc2Semitones": 0,
+  "osc2DetuneCents": 13.5,
+  "osc2Mix": 0.92,
+  "subMix": 0.18,
+  "filterKind": "lowpass",
+  "cutoffHz": 1750,
+  "resonance": 0.18,
+  "filterEnvAmountHz": 1100,
+  "keyTrack": 0.55,
+  "filterEnvelope": {
+    "attackSec": 0.3,
+    "decaySec": 0.8,
+    "sustainLevel": 0.68,
+    "releaseSec": 0.65
+  },
+  "lfoRateHz": 4.8,
+  "lfoPitchCents": 8.5,
+  "lfoDelaySec": 0.32,
+  "bodyFormantHz": 410,
+  "bodyFormantMix": 0.34,
+  "envelope": {
+    "attackSec": 0.24,
+    "decaySec": 0.45,
+    "sustainLevel": 0.88,
+    "releaseSec": 0.65
+  }
+}

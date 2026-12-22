@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "name": "Bowed Solo Violin",
+  "engine": "subtractive",
+  "gain": 0.82,
+  "polyphony": 12,
+  "stereoSpread": 0.22,
+  "osc1Wave": "saw",
+  "osc2Wave": "saw",
+  "osc2Semitones": 0,
+  "osc2DetuneCents": 4.5,
+  "osc2Mix": 0.38,
+  "noiseMix": 0.035,
+  "filterKind": "lowpass",
+  "cutoffHz": 2050,
+  "resonance": 0.24,
+  "filterEnvAmountHz": 900,
+  "keyTrack": 0.65,
+  "filterEnvelope": {
+    "attackSec": 0.14,
+    "decaySec": 0.45,
+    "sustainLevel": 0.72,
+    "releaseSec": 0.26
+  },
+  "lfoRateHz": 5.6,
+  "lfoPitchCents": 18,
+  "lfoDelaySec": 0.26,
+  "bodyFormantHz": 520,
+  "bodyFormantMix": 0.44,
+  "envelope": {
+    "attackSec": 0.11,
+    "decaySec": 0.25,
+    "sustainLevel": 0.9,
+    "releaseSec": 0.24
+  }
+}

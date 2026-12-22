@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "namespace": "expub/synth",
+  "entries": [
+    {
+      "id": "expub/synth/chip-pwm-arp",
+      "kind": "synth",
+      "label": "SID PWM Chord Arp (Chiptune)",
+      "file": "chip-pwm-arp.synth.json",
+      "sizeBytes": 398,
+      "sha256": "a2b62e679d5908dc8a4511d5018f29984c1901419158bacfcc0bba74bd5e2f7f"
+    },
+    {
+      "id": "expub/synth/chip-retro-noise",
+      "kind": "synth",
+      "label": "Retro LFSR Noise Perc (Chiptune)",
+      "file": "chip-retro-noise.synth.json",
+      "sizeBytes": 270,
+      "sha256": "05079679dca9b8a0cb9ed1bcf7b3bb5113db5b186fd0cc7621724b2dff667035"
+    },
+    {
+      "id": "expub/synth/chip-square-lead",
+      "kind": "synth",
+      "label": "NES Square Lead (Chiptune)",
+      "file": "chip-square-lead.synth.json",
+      "sizeBytes": 341,
+      "sha256": "3c93b43bdf90b1624377bfd1d03104fb9463115a6b9ce1e45d6f2b7d09b24381"
+    },
+    {
+      "id": "expub/synth/chip-triangle-bass",
+      "kind": "synth",
+      "label": "NES Triangle Bass (Chiptune)",
+      "file": "chip-triangle-bass.synth.json",
+      "sizeBytes": 294,
+      "sha256": "69056c3edef38aa707bc8e05389da40ebfac44fe33c655b9593f48a38385ec49"
+    },
+    {
+      "id": "expub/synth/drum-kit-808",
+      "kind": "synth",
+      "label": "808 Electronic GM Drum Kit (0 KB DSP)",
+      "file": "drum-kit-808.synth.json",
+      "sizeBytes": 256,
+      "sha256": "24f456ba280ca4d2d41c1d31316a336b5e810180c758d8af0c3748f51b09aeec"
+    },
+    {
+      "id": "expub/synth/drum-kit-acoustic",
+      "kind": "synth",
+      "label": "Acoustic-Pop Hybrid GM Drum Kit (0 KB DSP)",
+      "file": "drum-kit-acoustic.synth.json",
+      "sizeBytes": 262,
+      "sha256": "c3631677c18c6c5969cb632dbba34633744efd0ed5de8d8acd1629ef310889df"
+    },
+    {
+      "id": "expub/synth/fm-dx-epiano",
+      "kind": "synth",
+      "label": "DX Electric Piano (4-op FM)",
+      "file": "fm-dx-epiano.synth.json",
+      "sizeBytes": 1189,
+      "sha256": "ffbf30ebb154a799e0bf4dd1ad83d7d137cb6e4ce4f81c25e74677746dfd8da7"
+    },
+    {
+      "id": "expub/synth/fm-glass-bells",
+      "kind": "synth",
+      "label": "FM Glass Celesta Bells (4-op FM)",
+      "file": "fm-glass-bells.synth.json",
+      "sizeBytes": 1175,
+      "sha256": "90272d2a7e95e7d18387d6a65ee50f997ae0c162c54312b27b4c5a4c18e7272e"
+    },
+    {
+      "id": "expub/synth/fm-punch-bass",
+      "kind": "synth",
+      "label": "Punchy FM Synth Bass (4-op FM)",
+      "file": "fm-punch-bass.synth.json",
+      "sizeBytes": 1180,
+      "sha256": "ce8fb62592ce8ecdec57793d5c2ada3c8e0f8167a656ac277049a645380e242b"
+    },
+    {
+      "id": "expub/synth/fm-wind-chimes",
+      "kind": "synth",
+      "label": "Crystal Wind Chimes (4-op FM)",
+      "file": "fm-wind-chimes.synth.json",
+      "sizeBytes": 1187,
+      "sha256": "ff450f578622bccc159b38c2584a740aa61d957fa640a71c22d788f298e667ae"
+    },
+    {
+      "id": "expub/synth/guitar-electric-clean",
+      "kind": "synth",
+      "label": "Clean Electric Guitar (0 KB Pluck)",
+      "file": "guitar-electric-clean.synth.json",
+      "sizeBytes": 346,
+      "sha256": "992ec73964b66891433274c0a02c63aa80b6fd9c2f7a4b0985f589ad4cddc723"
+    },
+    {
+      "id": "expub/synth/guitar-steel-acoustic",
+      "kind": "synth",
+      "label": "Steel-String Acoustic Guitar (0 KB Unison Pluck)",
+      "file": "guitar-steel-acoustic.synth.json",
+      "sizeBytes": 396,
+      "sha256": "adfa7363846b63324cbf8e401c59ca8b0d3680793b0cd20ced930420b826081b"
+    },
+    {
+      "id": "expub/synth/piano-bright-stage",
+      "kind": "synth",
+      "label": "Bright Stage Piano (0 KB Unison Pluck)",
+      "file": "piano-bright-stage.synth.json",
+      "sizeBytes": 395,
+      "sha256": "f584b507baad333943a6306ff013c1b001cfee660a6442e1f317a35ac938ff3f"
+    },
+    {
+      "id": "expub/synth/piano-physical-grand",
+      "kind": "synth",
+      "label": "Physical Grand Piano (0 KB Unison Pluck)",
+      "file": "piano-physical-grand.synth.json",
+      "sizeBytes": 396,
+      "sha256": "646cfe2df3fec0845b08b111d8ada5ef0ea1a22550017cd48e557b557d530503"
+    },
+    {
+      "id": "expub/synth/pluck-guzheng",
+      "kind": "synth",
+      "label": "Guzheng Resonant Pluck (Karplus-Strong Physical)",
+      "file": "pluck-guzheng.synth.json",
+      "sizeBytes": 346,
+      "sha256": "1923a1d4e1c5a05ab37bec38dc4b1e784e684936f782dc85dc688c697315cfdb"
+    },
+    {
+      "id": "expub/synth/pluck-harp",
+      "kind": "synth",
+      "label": "Warm Finger Harp (Karplus-Strong Physical)",
+      "file": "pluck-harp.synth.json",
+      "sizeBytes": 341,
+      "sha256": "9e475940653a5ba45f4fc050e65f1849ae9a7e7d55dc59253d34e485976c910c"
+    },
+    {
+      "id": "expub/synth/pluck-nylon-guitar",
+      "kind": "synth",
+      "label": "Nylon Acoustic Guitar (Karplus-Strong Physical)",
+      "file": "pluck-nylon-guitar.synth.json",
+      "sizeBytes": 344,
+      "sha256": "ba3e2960f46400f01c216ef0d6121781ef00bd8cce2f08033a72d59659386161"
+    },
+    {
+      "id": "expub/synth/pluck-pipa",
+      "kind": "synth",
+      "label": "Pipa Plucked Lute (Karplus-Strong Physical)",
+      "file": "pluck-pipa.synth.json",
+      "sizeBytes": 344,
+      "sha256": "5e6e549258a1e8f4eb072ce6fb5820681c6a4e3db46ea4f06cc06977b08fdc10"
+    },
+    {
+      "id": "expub/synth/strings-ensemble",
+      "kind": "synth",
+      "label": "Symphonic Strings Ensemble (0 KB Formant VA)",
+      "file": "strings-ensemble.synth.json",
+      "sizeBytes": 731,
+      "sha256": "e0642ece89b3ffe6e36805dfc93b063a2e2af2bc483e826f31daf16a1b10d5dc"
+    },
+    {
+      "id": "expub/synth/va-analog-bass",
+      "kind": "synth",
+      "label": "Analog Saw Sub Bass (VA Subtractive)",
+      "file": "va-analog-bass.synth.json",
+      "sizeBytes": 641,
+      "sha256": "a887ca50ff984239f2651cbb43b93386a55c0165b1c38f8da04222aec6a4ccd4"
+    },
+    {
+      "id": "expub/synth/va-super-lead",
+      "kind": "synth",
+      "label": "Detuned Super Lead (VA Subtractive)",
+      "file": "va-super-lead.synth.json",
+      "sizeBytes": 657,
+      "sha256": "9ad8133b31e6ec3515b2d253bc819f5a197889ed067a3ed6ccceb6f78366fe3d"
+    },
+    {
+      "id": "expub/synth/va-synth-brass",
+      "kind": "synth",
+      "label": "80s Polysynth Brass (VA Subtractive)",
+      "file": "va-synth-brass.synth.json",
+      "sizeBytes": 595,
+      "sha256": "2d1f65ff07046269984af5c62985ad46ea512443403197a0765f65dc0b34ba4b"
+    },
+    {
+      "id": "expub/synth/va-warm-pad",
+      "kind": "synth",
+      "label": "Warm Analog Pad (VA Subtractive)",
+      "file": "va-warm-pad.synth.json",
+      "sizeBytes": 676,
+      "sha256": "37ee976cb6739143c4c3b471728d412d79ad7f1c629300c30394a0d13cbfc09e"
+    },
+    {
+      "id": "expub/synth/violin-bowed-solo",
+      "kind": "synth",
+      "label": "Bowed Solo Violin (0 KB Formant VA)",
+      "file": "violin-bowed-solo.synth.json",
+      "sizeBytes": 733,
+      "sha256": "b19c7d31498ae0d447ff2c8de27353473d5c391935e4cb61bcabc7580a1d36cf"
+    }
+  ]
+}

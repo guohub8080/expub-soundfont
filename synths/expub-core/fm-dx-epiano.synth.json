@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "name": "DX Electric Piano",
+  "engine": "fm",
+  "gain": 0.84,
+  "polyphony": 16,
+  "stereoSpread": 0.28,
+  "algorithm": "dual_pair",
+  "feedback": 0.18,
+  "modulationIndex": 2.4,
+  "operators": [
+    {
+      "ratio": 1,
+      "detuneCents": 0,
+      "level": 1,
+      "velocitySens": 0.55,
+      "envelope": {
+        "attackSec": 0.004,
+        "decaySec": 1.35,
+        "sustainLevel": 0.22,
+        "releaseSec": 0.38
+      }
+    },
+    {
+      "ratio": 1,
+      "detuneCents": 2,
+      "level": 0.65,
+      "velocitySens": 0.8,
+      "envelope": {
+        "attackSec": 0.002,
+        "decaySec": 0.45,
+        "sustainLevel": 0.08,
+        "releaseSec": 0.22
+      }
+    },
+    {
+      "ratio": 1,
+      "detuneCents": -5,
+      "level": 0.62,
+      "velocitySens": 0.5,
+      "envelope": {
+        "attackSec": 0.004,
+        "decaySec": 1.25,
+        "sustainLevel": 0.18,
+        "releaseSec": 0.36
+      }
+    },
+    {
+      "ratio": 14,
+      "detuneCents": 0,
+      "level": 0.24,
+      "velocitySens": 0.95,
+      "envelope": {
+        "attackSec": 0.001,
+        "decaySec": 0.075,
+        "sustainLevel": 0,
+        "releaseSec": 0.06
+      }
+    }
+  ]
+}

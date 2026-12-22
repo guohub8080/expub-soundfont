@@ -1,0 +1,18 @@
+{
+  "version": 1,
+  "name": "NES Square Lead",
+  "engine": "chiptune",
+  "gain": 0.72,
+  "polyphony": 8,
+  "stereoSpread": 0.12,
+  "waveform": "pulse",
+  "dutyCycle": 0.25,
+  "vibratoDepthCents": 12,
+  "vibratoRateHz": 5.8,
+  "envelope": {
+    "attackSec": 0.004,
+    "decaySec": 0.14,
+    "sustainLevel": 0.75,
+    "releaseSec": 0.12
+  }
+}

@@ -1,4 +1,500 @@
 {
   "version": 1,
-  "packs": []
+  "packs": [
+    {
+      "zone": "banks",
+      "pack": "gm-musescore",
+      "namespace": "expub/gm-musescore",
+      "label": "MuseScore Basic GM (SF3)",
+      "license": "MIT",
+      "origin": "https://github.com/musescore/MuseScore/tree/main/share/sound",
+      "notes": "Lossless GM1 (128 melodic) + 12 GS/Marching drum kits (140 presets total) SF3 slices from official MS Basic.sf3 (MuseScore / Frank Wen / Michael Cowgill / S. Christian Collins)"
+    },
+    {
+      "zone": "banks",
+      "pack": "gm-fluid",
+      "namespace": "expub/gm-fluid",
+      "label": "FluidR3Mono GM (SF3)",
+      "license": "MIT",
+      "origin": "https://github.com/musescore/MuseScore/tree/main/share/sound",
+      "notes": "Lossless GM1 (128 melodic) + 12 GS/Marching drum kits (140 presets total) SF3 slices from FluidR3Mono_GM.sf3 (Copyright Frank Wen 2000-2008, Mono conversion Michael Cowgill 2014-2017)"
+    },
+    {
+      "zone": "banks",
+      "pack": "gm-generaluser",
+      "namespace": "expub/gm-generaluser",
+      "label": "GeneralUser GS v2.0.3 GM (SF3)",
+      "license": "GeneralUser-GS-2.0",
+      "origin": "https://github.com/mrbumpy409/GeneralUser-GS",
+      "notes": "GM1 (128 melodic) + 13 GS drum kits including 808/909, Electronic, Dance, Jazz, Brush, Orchestral & SFX (141 presets total) Ogg Vorbis SF3 slices (VBR q=0.45) from GeneralUser GS v2.0.3 by S. Christian Collins (http://www.schristiancollins.com)"
+    },
+    {
+      "zone": "banks",
+      "pack": "piano-upright-kw",
+      "namespace": "expub/piano-upright-kw",
+      "label": "Upright Piano KW (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#UprightKW",
+      "notes": "Solo Kawai upright piano SF3 slice (VBR q=0.45) from FreePats UprightPianoKW-small-SF2-20190703 (Gonzalo & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "ep-fm",
+      "namespace": "expub/ep-fm",
+      "label": "FM Electric Piano 1 (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Piano/electric-piano.html",
+      "notes": "Solo DX7-style FM Electric Piano SF3 slices (4 presets, VBR q=0.45) from FreePats FM-Piano1 SF2-20190916 (Roberto via Hexter)"
+    },
+    {
+      "zone": "banks",
+      "pack": "guitar-spanish",
+      "namespace": "expub/guitar-spanish",
+      "label": "Spanish Classical Guitar (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Guitar/acoustic-guitar.html",
+      "notes": "Solo nylon Spanish classical guitar SF3 slice (VBR q=0.45) from FreePats SpanishClassicalGuitar-SF2-20190618 (Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "ukulele",
+      "namespace": "expub/ukulele",
+      "label": "Flight Fireball Tenor Ukulele (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Guitar/acoustic-guitar.html",
+      "notes": "Solo tenor ukulele SF3 slice (VBR q=0.45) from FreePats Ukulele SF2-20260811 (Mateusz Dabrowski)"
+    },
+    {
+      "zone": "banks",
+      "pack": "bass-finger",
+      "namespace": "expub/bass-finger",
+      "label": "Fingered Electric Bass YR (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Guitar/electric-bass.html",
+      "notes": "Solo Yamaha RBX fingered electric bass SF3 slice (VBR q=0.45) from FreePats FingerBassYR SF2-20190930 (Andrea Biasior & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "harp-concert",
+      "namespace": "expub/harp-concert",
+      "label": "Versilian Concert Harp (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Orchestral/harp.html",
+      "notes": "Solo concert harp SF3 slice (VBR q=0.45) from FreePats ConcertHarp-small-SF2-20200702 (Versilian Studios VCSL / K. Smith / Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "organ-church",
+      "namespace": "expub/organ-church",
+      "label": "Church Pipe Organ (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Organ/pipe-organ.html",
+      "notes": "Solo Aeolus church pipe organ SF3 slice (VBR q=0.45) from FreePats ChurchOrganEmulation-SF2-20190924 (Roberto via Aeolus)"
+    },
+    {
+      "zone": "banks",
+      "pack": "clarinet",
+      "namespace": "expub/clarinet",
+      "label": "Solo Clarinet (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Reed/clarinet.html",
+      "notes": "Solo clarinet SF3 slice (VBR q=0.45) from FreePats Clarinet-SF2-20190818 (Tyler Dence, Kaili Dence & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "ocarina",
+      "namespace": "expub/ocarina",
+      "label": "Ocarina (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Wind/ocarina.html",
+      "notes": "Solo ocarina SF3 slice (VBR q=0.45) from FreePats Ocarina SF2-20241002 (Xavimart, Gonzalo & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "hang-drum",
+      "namespace": "expub/hang-drum",
+      "label": "Hang Drum in D Minor (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/ChromaticPercussion/hang.html",
+      "notes": "Solo D minor steel hang drum SF3 slice (A3, C4, D4, E4, F4, G4, A4, Bb4, C5, D5; VBR q=0.45) from FreePats Hang-D-minor SF2-20220330 (Mar, Gonzalo & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "kalimba",
+      "namespace": "expub/kalimba",
+      "label": "Kalimba (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Ethnic/kalimba.html",
+      "notes": "Solo kalimba thumb piano SF3 slice (VBR q=0.45) from FreePats Kalimba-SF2-20190723 (Xavimart, Gonzalo & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "erhu",
+      "namespace": "expub/erhu",
+      "label": "Erhu Solo (SF3 Chinese)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sfzinstruments/aliexpress-erhu",
+      "notes": "Chromatic real-recorded stereo Erhu sustain SF3 slice (D4-A5, VBR q=0.45) built from sfzinstruments/aliexpress-erhu CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "zither-dantranh",
+      "namespace": "expub/zither-dantranh",
+      "label": "Dan Tranh Asian Zither (SF3 Oriental)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sgossner/VCSL",
+      "notes": "Real-recorded Dan Tranh Asian zither (Guzheng family) SF3 slices (Plucked 3-velocity + Tremolo, VBR q=0.45) built from Versilian Community Sample Library (VCSL) CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "dizi",
+      "namespace": "expub/dizi",
+      "label": "Chinese Dizi Bamboo Flute (SF3 Chinese)",
+      "license": "CC0-1.0",
+      "origin": "https://freesound.org/people/Hypnotriod/packs/21613/",
+      "notes": "Chinese C-key Dizi bamboo flute lossless Ogg Vorbis SF3 slice (8 natural notes F5-G6) from Freesound Hypnotriod CC0-1.0 pack"
+    },
+    {
+      "zone": "banks",
+      "pack": "gong-chinese",
+      "namespace": "expub/gong-chinese",
+      "label": "Chinese Gong & Oriental Percussion (SF3)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sgossner/VCSL",
+      "notes": "Oriental percussion SF3 kit (multi-velocity Large Gong, Woodblock, Slit Drum, Finger Cymbals) built from VCSL CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "drum-tr808",
+      "namespace": "expub/drum-tr808",
+      "label": "Roland TR-808 Vintage Drum Machine (SF3)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/tidalcycles/sounds-tr808-fischer",
+      "notes": "Authentic Roland TR-808 GM drum kit (bank 128:0) + melodic 808 Sub Bass (bank 0:0) SF3 slices built from Michael Fischer CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "drum-linndrum",
+      "namespace": "expub/drum-linndrum",
+      "label": "LinnDrum LM-2 Vintage Drum Machine (SF3)",
+      "license": "Public Domain",
+      "origin": "https://github.com/oramics/sampled",
+      "notes": "Iconic 1982 LinnDrum LM-2 GM drum kit (bank 128:0) SF3 slice built from oramics/sampled Public Domain Hyperreal WAV archive"
+    },
+    {
+      "zone": "banks",
+      "pack": "drum-cr78",
+      "namespace": "expub/drum-cr78",
+      "label": "Roland CR-78 Vintage Drum Machine (SF3)",
+      "license": "Public Domain",
+      "origin": "https://github.com/oramics/sampled",
+      "notes": "Classic 1978 Roland CompuRhythm CR-78 GM drum kit (bank 128:0) SF3 slice built from oramics/sampled Public Domain WAV archive"
+    },
+    {
+      "zone": "banks",
+      "pack": "drum-tr505",
+      "namespace": "expub/drum-tr505",
+      "label": "Roland TR-505 Vintage Drum Machine (SF3)",
+      "license": "Public Domain",
+      "origin": "https://github.com/oramics/sampled",
+      "notes": "Classic 1986 Roland TR-505 PCM GM drum kit (bank 128:0) SF3 slice built from oramics/sampled Public Domain WAV archive"
+    },
+    {
+      "zone": "banks",
+      "pack": "drum-mrk2",
+      "namespace": "expub/drum-mrk2",
+      "label": "Maestro Rhythm King MRK-2 (SF3)",
+      "license": "Public Domain",
+      "origin": "https://github.com/oramics/sampled",
+      "notes": "Vintage Maestro Rhythm King MRK-2 analog drum kit (bank 128:0) SF3 slice built from oramics/sampled Public Domain WAV archive"
+    },
+    {
+      "zone": "banks",
+      "pack": "piano-ydp",
+      "namespace": "expub/piano-ydp",
+      "label": "Yamaha Disklavier Pro Grand Piano (SF3)",
+      "license": "CC-BY-3.0",
+      "origin": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html",
+      "notes": "Concert Grand Piano SF3 slice (VBR q=0.40) from FreePats YDP-GrandPiano-20160804 (Zenph Studios / OLPC / Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "drum-acoustic-muldjord",
+      "namespace": "expub/drum-acoustic-muldjord",
+      "label": "MuldjordKit Studio Acoustic Drums (SF3)",
+      "license": "CC-BY-4.0",
+      "origin": "https://freepats.zenvoid.org/Percussion/acoustic-drum-kit.html",
+      "notes": "Multi-velocity acoustic studio drum kit SF3 slice (VBR q=0.45) from FreePats MuldjordKit-20201018 (Lars Muldjord & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "drum-synth-fp",
+      "namespace": "expub/drum-synth-fp",
+      "label": "Analog Synthesizer Percussion (SF3)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Percussion/electric-percussion.html",
+      "notes": "Analog synthesizer percussion SF3 slice (VBR q=0.45) from FreePats SynthesizerPercussion-20220718"
+    },
+    {
+      "zone": "banks",
+      "pack": "strings-violin",
+      "namespace": "expub/strings-violin",
+      "label": "Violin Section (SF3 Orchestral)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sgossner/VSCO-2-CE",
+      "notes": "2-velocity vibrato orchestral violin section SF3 slice (VBR q=0.42) built from VSCO-2 Community Edition CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "strings-cello",
+      "namespace": "expub/strings-cello",
+      "label": "Cello Section (SF3 Orchestral)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sgossner/VSCO-2-CE",
+      "notes": "2-velocity vibrato orchestral cello section SF3 slice (VBR q=0.42) built from VSCO-2 Community Edition CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "flute-concert",
+      "namespace": "expub/flute-concert",
+      "label": "Concert Flute (SF3 Orchestral)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sgossner/VSCO-2-CE",
+      "notes": "2-velocity orchestral concert flute SF3 slice (VBR q=0.45) built from VSCO-2 Community Edition CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "trumpet",
+      "namespace": "expub/trumpet",
+      "label": "Concert Trumpet (SF3 Orchestral)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sgossner/VSCO-2-CE",
+      "notes": "2-velocity vibrato concert trumpet SF3 slice (VBR q=0.45) built from VSCO-2 Community Edition CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "sax-tenor",
+      "namespace": "expub/sax-tenor",
+      "label": "Tenor Saxophone (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Reed/saxophone.html",
+      "notes": "Solo tenor saxophone SF3 slice (VBR q=0.45) from FreePats TenorSaxophone-small-20200717 (VCSL & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "marimba",
+      "namespace": "expub/marimba",
+      "label": "Concert Marimba (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sgossner/VCSL",
+      "notes": "3-velocity concert marimba SF3 slice (VBR q=0.45) built from VCSL CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "vibraphone",
+      "namespace": "expub/vibraphone",
+      "label": "Concert Vibraphone (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sgossner/VCSL",
+      "notes": "Concert vibraphone SF3 slices (Hard Mallets & Soft Mallets, 2 velocities each, VBR q=0.45) built from VCSL CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "xylophone",
+      "namespace": "expub/xylophone",
+      "label": "Xylophone Medium Mallets (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/ChromaticPercussion/xylophone.html",
+      "notes": "Xylophone SF3 slice (VBR q=0.45) from FreePats Xylophone-MediumMallets-20200706 (VCSL & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "timpani",
+      "namespace": "expub/timpani",
+      "label": "Orchestral Timpani (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Percussion/orchestral-percussion.html",
+      "notes": "Orchestral timpani SF3 slice (VBR q=0.45) from FreePats Timpani-20240810 (VCSL & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "tubular-bells",
+      "namespace": "expub/tubular-bells",
+      "label": "Tubular Bells (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/ChromaticPercussion/tubular-bells.html",
+      "notes": "Orchestral tubular bells SF3 slice (VBR q=0.45) from FreePats TubularBells-small-20241130 (VCSL & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "recorder",
+      "namespace": "expub/recorder",
+      "label": "Wooden Recorder (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Wind/recorder.html",
+      "notes": "Wooden recorder SF3 slices (3 presets, VBR q=0.45) from FreePats Recorder-20201205"
+    },
+    {
+      "zone": "banks",
+      "pack": "organ-drawbar",
+      "namespace": "expub/organ-drawbar",
+      "label": "Hammond Drawbar Organ (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Organ/electric-organ.html",
+      "notes": "Electromechanical Hammond-style drawbar organ SF3 slice (VBR q=0.45) from FreePats DrawbarOrganEmulation-20190712"
+    },
+    {
+      "zone": "banks",
+      "pack": "guitar-electric-clean",
+      "namespace": "expub/guitar-electric-clean",
+      "label": "Clean Electric Guitar FSBS (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html",
+      "notes": "Clean bridge electric guitar SF3 slice (VBR q=0.45) from FreePats EGuitarFSBS-clean-bridge-small-20260807"
+    },
+    {
+      "zone": "banks",
+      "pack": "guitar-electric-jazz",
+      "namespace": "expub/guitar-electric-jazz",
+      "label": "Jazz Electric Guitar FSBS (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/ElectricGuitar/clean-electric-guitar.html",
+      "notes": "Jazz bridge electric guitar SF3 slice (VBR q=0.45) from FreePats EGuitarFSBS-jazz-bridge-small-20260807"
+    },
+    {
+      "zone": "banks",
+      "pack": "bass-lately",
+      "namespace": "expub/bass-lately",
+      "label": "Lately Bass TX81Z (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Synthesizer/synth-bass.html",
+      "notes": "Classic 90s TX81Z Lately Bass FM synth patch SF3 slice (VBR q=0.45) from FreePats LatelyBass-20240409 (Yingchun Soul & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "percussion-world",
+      "namespace": "expub/percussion-world",
+      "label": "World Percussion (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Percussion/world-and-rare-percussion.html",
+      "notes": "World percussion SF3 slice (cajon, bongos, congas, claves; VBR q=0.45) from FreePats WorldPercussion-20200905 (VCSL & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "piano-salamander-c5",
+      "namespace": "expub/piano-salamander-c5",
+      "label": "Yamaha C5 Salamander Grand Piano V3 (SF3 Lite)",
+      "license": "CC-BY-3.0",
+      "origin": "https://freepats.zenvoid.org/Piano/acoustic-grand-piano.html#SalamanderGrandPiano",
+      "notes": "4-velocity stereo lite SF3 slice (VBR q=0.35, 240 stereo zones, capped 9s) derived from Alexander Holm's Salamander Grand Piano V3 (Yamaha C5) via FreePats"
+    },
+    {
+      "zone": "banks",
+      "pack": "piano-headroom-c3",
+      "namespace": "expub/piano-headroom-c3",
+      "label": "Headroom Piano (Yamaha C3 Grand, SF3)",
+      "license": "CC-BY-4.0",
+      "origin": "https://github.com/sfzinstruments/BengtNilsson.HeadroomPiano",
+      "notes": "5-velocity Close-mic stereo SF3 slice (VBR q=0.35, keeping original name 'Headroom Piano' per author requirement) derived from Bengt Nilsson's Headroom Piano (Yamaha C3) SFZ by kinwie"
+    },
+    {
+      "zone": "banks",
+      "pack": "piano-upright-yamaha",
+      "namespace": "expub/piano-upright-yamaha",
+      "label": "Yamaha Upright Piano (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sgossner/VCSL",
+      "notes": "3-velocity stereo Yamaha Upright Piano SF3 slice (VBR q=0.42) built from Versilian Community Sample Library (VCSL) CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "piano-cp80",
+      "namespace": "expub/piano-cp80",
+      "label": "Yamaha CP-80 Electric Grand Piano (SF3)",
+      "license": "CC-BY-3.0",
+      "origin": "https://github.com/sfzinstruments/GregSullivan.E-Pianos",
+      "notes": "4-velocity (PP/MP/F/FF) Yamaha CP-80 Electric Grand Piano SF3 slice (VBR q=0.42) derived from Greg Sullivan's v1.3 samples & kinwie SFZ mapping"
+    },
+    {
+      "zone": "banks",
+      "pack": "ep-fm2",
+      "namespace": "expub/ep-fm2",
+      "label": "FM Electric Piano 2 DX7 Bright (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Piano/electric-piano.html",
+      "notes": "Bright Yamaha DX7-style FM Electric Piano #2 SF3 slice (VBR q=0.45) from FreePats FM-Piano2 SF2-20161112 (Roberto via Hexter)"
+    },
+    {
+      "zone": "banks",
+      "pack": "bass-picked",
+      "namespace": "expub/bass-picked",
+      "label": "Picked Electric Bass YR (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://freepats.zenvoid.org/Guitar/electric-bass.html",
+      "notes": "Solo Yamaha RBX picked electric bass SF3 slice (VBR q=0.45) from FreePats PickedBassYR SF2-20190930 (Andrea Biasior & Roberto)"
+    },
+    {
+      "zone": "banks",
+      "pack": "wind-chimes",
+      "namespace": "expub/wind-chimes",
+      "label": "Wind Chimes, Bell Tree & Hand Chimes (SF3)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sgossner/VCSL",
+      "notes": "Melodic stereo Hand Chimes (prog 0) + Mark Tree Wind Chimes sweeps & Bell Tree glissandos/hits (prog 1) SF3 slices (VBR q=0.45) built from VCSL CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "glockenspiel",
+      "namespace": "expub/glockenspiel",
+      "label": "Concert Glockenspiel (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sgossner/VCSL",
+      "notes": "3-velocity metallic concert glockenspiel SF3 slice (VBR q=0.45) built from VCSL CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "harp-folk",
+      "namespace": "expub/harp-folk",
+      "label": "Celtic Folk Harp (SF3 Solo)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sgossner/VCSL",
+      "notes": "2-velocity stereo Celtic Folk Harp SF3 slice (C2-C6, VBR q=0.45) built from VCSL CC0-1.0 WAVs"
+    },
+    {
+      "zone": "banks",
+      "pack": "guzheng",
+      "namespace": "expub/guzheng",
+      "label": "Chinese Guzheng Zither (SF3 Chinese)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sparklecatta-lang/XSXB-Band-Samples",
+      "notes": "Real-recorded Chinese Guzheng SF3 slice (D2-D6, VBR q=0.45) derived from XSXB-Band-Samples CC0-1.0 (upstream Freesound Pufermufin CC0)"
+    },
+    {
+      "zone": "banks",
+      "pack": "xiao",
+      "namespace": "expub/xiao",
+      "label": "Chinese Xiao Vertical Bamboo Flute (SF3 Chinese)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sparklecatta-lang/XSXB-Band-Samples",
+      "notes": "Chinese Xiao SF3 slices (Sustain + Vibrato, F3-C6, VBR q=0.45) derived from XSXB-Band-Samples CC0-1.0 (VCSL reshaped)"
+    },
+    {
+      "zone": "banks",
+      "pack": "suona",
+      "namespace": "expub/suona",
+      "label": "Chinese Suona Shawm (SF3 Chinese)",
+      "license": "CC0-1.0",
+      "origin": "https://github.com/sparklecatta-lang/XSXB-Band-Samples",
+      "notes": "Chinese Suona SF3 slices (Sustain + Vibrato 2-velocity, A#3-F6, VBR q=0.45) derived from XSXB-Band-Samples CC0-1.0 (VSCO-2-CE reshaped)"
+    },
+    {
+      "zone": "synths",
+      "pack": "expub-core",
+      "namespace": "expub/synth",
+      "label": "ExPub Core Algorithmic Synth Presets (0 KB JSON)",
+      "license": "MIT",
+      "origin": "https://expub-soundfont.pages.dev/synths/expub-core/manifest.json",
+      "notes": "24 declarative 0 KB algorithmic synth JSON patches for midistage kind=synth covering the full 'Big Four + Pad' band (Physical Piano, Acoustic/Electric Guitar, Bowed Violin & Strings Ensemble, 808 & Acoustic GM Drum Kits, Warm Pad, Chiptune, 4-op FM Wind Chimes/Bells/DX EP/Bass, and Karplus-Strong Pipa/Guzheng/Harp)"
+    }
+  ]
 }

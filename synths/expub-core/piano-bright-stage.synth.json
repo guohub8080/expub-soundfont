@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "Bright Stage Piano",
+  "engine": "pluck",
+  "gain": 0.9,
+  "polyphony": 24,
+  "stereoSpread": 0.4,
+  "pickPosition": 0.14,
+  "damping": 0.13,
+  "decay": 0.9962,
+  "brightness": 0.88,
+  "excitationNoise": 0.68,
+  "excitationSaw": 0.32,
+  "unisonDetuneCents": 8.5,
+  "hammerSoftness": 0.45,
+  "bodyResonanceHz": 320,
+  "bodyResonanceMix": 0.24,
+  "releaseSec": 0.28
+}

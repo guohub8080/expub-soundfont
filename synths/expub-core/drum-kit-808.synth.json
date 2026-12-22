@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "name": "808 Synth Drum Kit",
+  "engine": "drum_kit",
+  "gain": 0.92,
+  "polyphony": 16,
+  "stereoSpread": 0.2,
+  "punch": 1.25,
+  "tone": 0.9,
+  "decayScale": 1.25,
+  "snareSnap": 0.95,
+  "hatBrightness": 1.05,
+  "metallicMix": 1.15
+}

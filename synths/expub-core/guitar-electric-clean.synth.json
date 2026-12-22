@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "Clean Electric Guitar",
+  "engine": "pluck",
+  "gain": 0.88,
+  "polyphony": 16,
+  "stereoSpread": 0.18,
+  "pickPosition": 0.18,
+  "damping": 0.28,
+  "decay": 0.9952,
+  "brightness": 0.76,
+  "excitationNoise": 0.78,
+  "excitationSaw": 0.22,
+  "bodyResonanceHz": 420,
+  "bodyResonanceMix": 0.18,
+  "releaseSec": 0.22
+}

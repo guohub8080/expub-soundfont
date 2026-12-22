@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "name": "Guzheng Physical Pluck",
+  "engine": "pluck",
+  "gain": 0.88,
+  "polyphony": 16,
+  "stereoSpread": 0.3,
+  "pickPosition": 0.26,
+  "damping": 0.18,
+  "decay": 0.9965,
+  "brightness": 0.82,
+  "excitationNoise": 0.86,
+  "excitationSaw": 0.14,
+  "bodyResonanceHz": 235,
+  "bodyResonanceMix": 0.24,
+  "releaseSec": 0.55
+}

@@ -159,10 +159,10 @@
     </header>
 
     <div class="toolbar">
-      <input id="q" type="search" placeholder="按 id / 乐器名过滤（例如 piano、guzheng、128-0）…" />
+      <input id="q" type="search" placeholder="按 id / 乐器名过滤（例如 piano、kalimba、128-0）…" />
       <select id="kind">
         <option value="all">全部类型</option>
-        <option value="sf2">SoundFont (.sf2)</option>
+        <option value="sf2">SoundFont (.sf3 / .sf2)</option>
         <option value="sample">Sampler (.wav/.ogg)</option>
       </select>
     </div>
@@ -214,7 +214,7 @@
             <article class="card">
               <div class="card-top">
                 <strong>${item.label || item.id}</strong>
-                <span class="badge">${item.kind || 'sf2'}</span>
+                <span class="badge">${item.format || item.kind || 'sf3'}</span>
               </div>
               <div class="id">${item.id}</div>
               <div class="meta">${fmtSize(item.sizeBytes || 0)} · sha256:${String(item.sha256 || '').slice(0, 12)}</div>

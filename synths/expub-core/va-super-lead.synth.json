@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "name": "Detuned Super Lead",
+  "engine": "subtractive",
+  "gain": 0.8,
+  "polyphony": 12,
+  "stereoSpread": 0.35,
+  "osc1Wave": "saw",
+  "osc2Wave": "saw",
+  "osc2Semitones": 0,
+  "osc2DetuneCents": 16,
+  "osc2Mix": 0.9,
+  "subMix": 0.15,
+  "filterKind": "lowpass",
+  "cutoffHz": 2600,
+  "resonance": 0.3,
+  "filterEnvAmountHz": 3200,
+  "keyTrack": 0.65,
+  "filterEnvelope": {
+    "attackSec": 0.008,
+    "decaySec": 0.28,
+    "sustainLevel": 0.48,
+    "releaseSec": 0.22
+  },
+  "lfoRateHz": 5.4,
+  "lfoPitchCents": 9,
+  "envelope": {
+    "attackSec": 0.008,
+    "decaySec": 0.16,
+    "sustainLevel": 0.84,
+    "releaseSec": 0.22
+  }
+}
