@@ -1,0 +1,58 @@
+{
+  "version": 1,
+  "namespace": "expub/ep-fm",
+  "entries": [
+    {
+      "id": "expub/ep-fm/0-0-fm-piano-1",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "FM Piano 1",
+      "bank": 0,
+      "program": 0,
+      "name": "FM Piano 1",
+      "file": "bank000-prog000.e5be8cd4.sf3",
+      "bytes": 3451558,
+      "sizeBytes": 3451558,
+      "sha256": "e5be8cd4d0884b7a939be1b23ed056c7c5d9967f3f1580477ff250d162129873"
+    },
+    {
+      "id": "expub/ep-fm/0-1-fm-piano-1-v60",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "FM Piano 1 v60",
+      "bank": 0,
+      "program": 1,
+      "name": "FM Piano 1 v60",
+      "file": "bank000-prog001.0cabbf40.sf3",
+      "bytes": 1076746,
+      "sizeBytes": 1076746,
+      "sha256": "0cabbf405173775fa649b5b3f931a5c13c539ee74c60a48fae4b797aa87c441f"
+    },
+    {
+      "id": "expub/ep-fm/0-2-fm-piano-1-v80",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "FM Piano 1 v80",
+      "bank": 0,
+      "program": 2,
+      "name": "FM Piano 1 v80",
+      "file": "bank000-prog002.81c6427a.sf3",
+      "bytes": 1176740,
+      "sizeBytes": 1176740,
+      "sha256": "81c6427a38a7587a380074cb7a315e60c0e79dbd770ec79a26f2ef62c077986c"
+    },
+    {
+      "id": "expub/ep-fm/0-3-fm-piano-1-v100",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "FM Piano 1 v100",
+      "bank": 0,
+      "program": 3,
+      "name": "FM Piano 1 v100",
+      "file": "bank000-prog003.b47da4af.sf3",
+      "bytes": 1198840,
+      "sizeBytes": 1198840,
+      "sha256": "b47da4af06ac0032c0ab798145815e91eacaa22c99c495824a8c62bdb3ce1824"
+    }
+  ]
+}

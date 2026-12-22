@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/erhu",
+  "entries": [
+    {
+      "id": "expub/erhu/0-0-erhu-sustain",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Erhu Sustain",
+      "bank": 0,
+      "program": 0,
+      "name": "Erhu Sustain",
+      "file": "bank000-prog000.d5eb31f6.sf3",
+      "bytes": 1132004,
+      "sizeBytes": 1132004,
+      "sha256": "d5eb31f641e1e059bab52bbf80498eeca6574eeec7b7322345c805dc1e0d9733"
+    }
+  ]
+}

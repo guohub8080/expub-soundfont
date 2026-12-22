@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/ep-fm2",
+  "entries": [
+    {
+      "id": "expub/ep-fm2/0-0-fm-piano-2",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "FM Piano 2",
+      "bank": 0,
+      "program": 0,
+      "name": "FM Piano 2",
+      "file": "bank000-prog000.5959369f.sf3",
+      "bytes": 1241812,
+      "sizeBytes": 1241812,
+      "sha256": "5959369f5b8b8338a6861167367e798e097217e34971b460088111e8b8079daa"
+    }
+  ]
+}

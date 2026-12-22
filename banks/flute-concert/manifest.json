@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/flute-concert",
+  "entries": [
+    {
+      "id": "expub/flute-concert/0-0-concert-flute",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Concert Flute",
+      "bank": 0,
+      "program": 0,
+      "name": "Concert Flute",
+      "file": "bank000-prog000.88fa2953.sf3",
+      "bytes": 1480344,
+      "sizeBytes": 1480344,
+      "sha256": "88fa2953fffd3772a7a7c24642a5f63becb64a1d1db3871d776b22361e5b530c"
+    }
+  ]
+}

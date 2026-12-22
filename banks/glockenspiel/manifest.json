@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/glockenspiel",
+  "entries": [
+    {
+      "id": "expub/glockenspiel/0-0-glockenspiel",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Glockenspiel",
+      "bank": 0,
+      "program": 0,
+      "name": "Glockenspiel",
+      "file": "bank000-prog000.a002bfb0.sf3",
+      "bytes": 1386404,
+      "sizeBytes": 1386404,
+      "sha256": "a002bfb0c55aa93adb863e10273739d161c01f43c08d76d0ed76fdcb406a9f9e"
+    }
+  ]
+}
