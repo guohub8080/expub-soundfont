@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "namespace": "expub/xiao",
+  "entries": [
+    {
+      "id": "expub/xiao/0-0-xiao-sustain",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Xiao Sustain",
+      "bank": 0,
+      "program": 0,
+      "name": "Xiao Sustain",
+      "file": "bank000-prog000.c7bf4ecf.sf3",
+      "bytes": 826538,
+      "sizeBytes": 826538,
+      "sha256": "c7bf4ecf33be4acdd02a103a01109553fc1498c0210ad6d3c9d68e95f67ecf21"
+    },
+    {
+      "id": "expub/xiao/0-1-xiao-vibrato",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Xiao Vibrato",
+      "bank": 0,
+      "program": 1,
+      "name": "Xiao Vibrato",
+      "file": "bank000-prog001.bf9a2853.sf3",
+      "bytes": 927164,
+      "sizeBytes": 927164,
+      "sha256": "bf9a2853aefb460217cfa4207d7e6d7e3dd6f43911937baa7358a3ae7b7dc8b6"
+    }
+  ]
+}

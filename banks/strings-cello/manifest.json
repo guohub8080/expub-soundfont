@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/strings-cello",
+  "entries": [
+    {
+      "id": "expub/strings-cello/0-0-cello-section",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Cello Section",
+      "bank": 0,
+      "program": 0,
+      "name": "Cello Section",
+      "file": "bank000-prog000.8c1f0cc3.sf3",
+      "bytes": 2211460,
+      "sizeBytes": 2211460,
+      "sha256": "8c1f0cc32e2ccc2b9f6b820fd6db3c565d312415776499bf259705fbdc03c0f0"
+    }
+  ]
+}

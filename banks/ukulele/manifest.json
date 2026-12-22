@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/ukulele",
+  "entries": [
+    {
+      "id": "expub/ukulele/0-0-ukulele",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Ukulele",
+      "bank": 0,
+      "program": 0,
+      "name": "Ukulele",
+      "file": "bank000-prog000.f69875f0.sf3",
+      "bytes": 313858,
+      "sizeBytes": 313858,
+      "sha256": "f69875f0071ea8f396e08e0a0409917118d416ccf9b1e041171096a57014464b"
+    }
+  ]
+}

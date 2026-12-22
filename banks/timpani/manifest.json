@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/timpani",
+  "entries": [
+    {
+      "id": "expub/timpani/0-0-timpani",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Timpani",
+      "bank": 0,
+      "program": 0,
+      "name": "Timpani",
+      "file": "bank000-prog000.449a4f90.sf3",
+      "bytes": 2063554,
+      "sizeBytes": 2063554,
+      "sha256": "449a4f90f65e36206d6e14638e84d7005d33b3537258508dd368cffbe637c69f"
+    }
+  ]
+}

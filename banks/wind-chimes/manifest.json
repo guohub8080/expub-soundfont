@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "namespace": "expub/wind-chimes",
+  "entries": [
+    {
+      "id": "expub/wind-chimes/0-0-hand-chimes",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Hand Chimes",
+      "bank": 0,
+      "program": 0,
+      "name": "Hand Chimes",
+      "file": "bank000-prog000.aced5f32.sf3",
+      "bytes": 962482,
+      "sizeBytes": 962482,
+      "sha256": "aced5f32ada899c199a2de739bda7acdcafbdbc46d465dfabb75b05882458cc9"
+    },
+    {
+      "id": "expub/wind-chimes/0-1-wind-chimes",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Wind Chimes",
+      "bank": 0,
+      "program": 1,
+      "name": "Wind Chimes",
+      "file": "bank000-prog001.709d27fa.sf3",
+      "bytes": 1905038,
+      "sizeBytes": 1905038,
+      "sha256": "709d27fa83aa32853cc3c807c6a885a1b126b19bd71cafd552c84723e063bd35"
+    }
+  ]
+}

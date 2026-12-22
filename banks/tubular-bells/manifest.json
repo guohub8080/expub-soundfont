@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/tubular-bells",
+  "entries": [
+    {
+      "id": "expub/tubular-bells/0-0-tubular-bells",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Tubular Bells",
+      "bank": 0,
+      "program": 0,
+      "name": "Tubular Bells",
+      "file": "bank000-prog000.f6682620.sf3",
+      "bytes": 779676,
+      "sizeBytes": 779676,
+      "sha256": "f66826203d27a48987928d0f729479941ba3005fb7a31cba9be1a4a1cdbca809"
+    }
+  ]
+}

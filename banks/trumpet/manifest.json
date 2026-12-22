@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/trumpet",
+  "entries": [
+    {
+      "id": "expub/trumpet/0-0-concert-trumpet",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Concert Trumpet",
+      "bank": 0,
+      "program": 0,
+      "name": "Concert Trumpet",
+      "file": "bank000-prog000.8a09d621.sf3",
+      "bytes": 1716496,
+      "sizeBytes": 1716496,
+      "sha256": "8a09d621f1793357856f4b9a583cf55a511f5db8cd890b34bdef0eddc8db352c"
+    }
+  ]
+}

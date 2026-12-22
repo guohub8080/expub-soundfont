@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/sax-tenor",
+  "entries": [
+    {
+      "id": "expub/sax-tenor/0-0-tenor-saxophone",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Tenor Saxophone",
+      "bank": 0,
+      "program": 0,
+      "name": "Tenor Saxophone",
+      "file": "bank000-prog000.7bed19a1.sf3",
+      "bytes": 1209054,
+      "sizeBytes": 1209054,
+      "sha256": "7bed19a1a21a9d5590be12b05225135a5360e45c2ae0bf6ae43587bbccacce97"
+    }
+  ]
+}

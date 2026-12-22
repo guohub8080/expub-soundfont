@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/strings-violin",
+  "entries": [
+    {
+      "id": "expub/strings-violin/0-0-violin-section",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Violin Section",
+      "bank": 0,
+      "program": 0,
+      "name": "Violin Section",
+      "file": "bank000-prog000.4bd47132.sf3",
+      "bytes": 1973704,
+      "sizeBytes": 1973704,
+      "sha256": "4bd47132f4e6f28216b4aa57095dad3fb19c543bedec79960942d1ed0b427438"
+    }
+  ]
+}

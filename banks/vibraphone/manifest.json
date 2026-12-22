@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "namespace": "expub/vibraphone",
+  "entries": [
+    {
+      "id": "expub/vibraphone/0-0-vibraphone-hard",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Vibraphone Hard",
+      "bank": 0,
+      "program": 0,
+      "name": "Vibraphone Hard",
+      "file": "bank000-prog000.94c71087.sf3",
+      "bytes": 1365090,
+      "sizeBytes": 1365090,
+      "sha256": "94c71087660875d1714282022bd893ec938af1f0e3a2b7a18853f53e0b864615"
+    },
+    {
+      "id": "expub/vibraphone/0-1-vibraphone-soft",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Vibraphone Soft",
+      "bank": 0,
+      "program": 1,
+      "name": "Vibraphone Soft",
+      "file": "bank000-prog001.3393b858.sf3",
+      "bytes": 1286858,
+      "sizeBytes": 1286858,
+      "sha256": "3393b8581aabd35e92e0c380915d86d57307c8875209fc8a0e931d595f42efcc"
+    }
+  ]
+}

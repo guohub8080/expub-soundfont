@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "namespace": "expub/zither-dantranh",
+  "entries": [
+    {
+      "id": "expub/zither-dantranh/0-0-dan-tranh-plucked",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Dan Tranh Plucked",
+      "bank": 0,
+      "program": 0,
+      "name": "Dan Tranh Plucked",
+      "file": "bank000-prog000.678f0908.sf3",
+      "bytes": 1443562,
+      "sizeBytes": 1443562,
+      "sha256": "678f0908d1008defc1c1d209b64d02cd00d56d894a53c84fd1f0c49078d922a9"
+    },
+    {
+      "id": "expub/zither-dantranh/0-1-dan-tranh-tremolo",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Dan Tranh Tremolo",
+      "bank": 0,
+      "program": 1,
+      "name": "Dan Tranh Tremolo",
+      "file": "bank000-prog001.f5038b54.sf3",
+      "bytes": 896774,
+      "sizeBytes": 896774,
+      "sha256": "f5038b54780bdd1dcfb2c5533afc12a038394d1c939c489ff274456e61aeeb75"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "namespace": "expub/xylophone",
+  "entries": [
+    {
+      "id": "expub/xylophone/0-0-xylophone",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Xylophone",
+      "bank": 0,
+      "program": 0,
+      "name": "Xylophone",
+      "file": "bank000-prog000.b041329b.sf3",
+      "bytes": 465836,
+      "sizeBytes": 465836,
+      "sha256": "b041329b291ce2e9ab74cad6ba6760402541f61ac38df43d79e72f1526e284ad"
+    }
+  ]
+}

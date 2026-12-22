@@ -1,0 +1,32 @@
+{
+  "version": 1,
+  "namespace": "expub/suona",
+  "entries": [
+    {
+      "id": "expub/suona/0-0-suona-sustain",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Suona Sustain",
+      "bank": 0,
+      "program": 0,
+      "name": "Suona Sustain",
+      "file": "bank000-prog000.c59ef24c.sf3",
+      "bytes": 1128706,
+      "sizeBytes": 1128706,
+      "sha256": "c59ef24c957d7f4a6e3f3517abc449904822d56fa3c0edf59f3390274f727b34"
+    },
+    {
+      "id": "expub/suona/0-1-suona-vibrato",
+      "kind": "sf2",
+      "format": "sf3",
+      "label": "Suona Vibrato",
+      "bank": 0,
+      "program": 1,
+      "name": "Suona Vibrato",
+      "file": "bank000-prog001.855e3501.sf3",
+      "bytes": 1104666,
+      "sizeBytes": 1104666,
+      "sha256": "855e3501491adde633d251f0b8e47ac24168f7a46b20bccda986ba3f258f6087"
+    }
+  ]
+}
